@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        h1 { text-align: center; }
+        .products { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .card { border: 1px solid #ddd; padding: 15px; width: 300px; text-align: center; }
+        .card img { max-width: 100%; height: 200px; object-fit: contain; }
+        .price { color: green; font-weight: bold; font-size: 20px; }
+        .rating { color: orange; }
+        .loading { text-align: center; padding: 50px; }
+        .error { color: red; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Products</h1>
+    <div id="products" class="products"></div>
+    <script src="script.js"></script>
+</body>
+</html>
